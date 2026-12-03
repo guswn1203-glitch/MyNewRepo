@@ -40,3 +40,4 @@ inference.py를 실행한다.
 **결과 고찰**
 
 이번 실습을 통해 Conda 가상 환경 구성과 git clone, pip install -r requirements.txt로 오픈소스 실행 환경을 만들고 mobilenetv3_large_100 모델과 --pretrained --device cpu --topk 5 옵션으로 이미지 5장의 분류 결과를 확인하는 과정을 익혔다. 또한 ImageNet 1000개 중 선택한 대상의 이미지 5장을 추론해 보며 예측 결과와 확률 차이를 직접 확인할 수 있었다.
+
